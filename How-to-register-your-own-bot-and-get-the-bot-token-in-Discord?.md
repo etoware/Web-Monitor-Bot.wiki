@@ -45,9 +45,8 @@ Bots cannot use invite links; they must be explicitly invited through the OAuth2
 ![](https://github.com/etomoisoft/Docs/blob/main/imgs/intro-bot-server.png)
 
 7. Click Continue and then on Authorize.
+8. Now you can copy bot token and paste it to your application (Web Monitor Bot).
 
-
-
-
+![](https://github.com/etomoisoft/Docs/blob/main/imgs/intro-token.png)
 
 
