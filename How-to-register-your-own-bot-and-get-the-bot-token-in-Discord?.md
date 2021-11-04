@@ -1,4 +1,4 @@
-### Creating a Discord Bot
+### Creating a Discord Bot for [WebMonitor](https://www.etoware.com/web-monitor)
 Before writing your bot, it is necessary to create a bot account via the Discord Applications Portal first.
 
 1. Visit the [Discord Applications Portal](https://discord.com/developers/applications/).
