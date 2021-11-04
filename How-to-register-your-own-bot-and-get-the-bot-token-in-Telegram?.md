@@ -1,4 +1,4 @@
-How to Create a New Bot for Telegram
+How to create a new Telegram bot for [WebMonitor](https://www.etoware.com/web-monitor)
 
 1. Open [Telegram messenger](https://telegram.org/apps), sign in to your account or create a new one.
 2. Enter @Botfather in the search tab and choose this bot. Note, official Telegram bots have a blue checkmark beside their name.
